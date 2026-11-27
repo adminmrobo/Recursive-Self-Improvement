@@ -372,7 +372,7 @@
       "robot": "jupanbot-v2",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — bulletin board with blank notes, sly AbaBot, Professor holding a red approval stamp (full prompt: docs/part2/GENSPARK_요청서_RSI2.md, 요청 1)",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": "#cover img.cv"
     },
@@ -393,12 +393,12 @@
       "robot": "jupanbot-v2",
       "prompt_en": null,
       "source_of": "p2_cover",
-      "status": "fallback"
+      "status": "ok"
     },
     {
       "id": "p2_sc_c2m1_1",
       "role": "scene",
-      "path": null,
+      "path": "part2/img/c2m1_1.webp",
       "size": [
         1024,
         1024
@@ -409,14 +409,14 @@
       "robot": "jupanbot-v2",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2m1_1\"]"
     },
     {
       "id": "p2_sc_c2m1_2",
       "role": "scene",
-      "path": null,
+      "path": "part2/img/c2m1_2.webp",
       "size": [
         1024,
         1024
@@ -430,14 +430,14 @@
       "robot": "none",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2m1_2\"]"
     },
     {
       "id": "p2_sc_c2m1_3",
       "role": "scene",
-      "path": null,
+      "path": "part2/img/c2m1_3.webp",
       "size": [
         1024,
         1024
@@ -451,14 +451,14 @@
       "robot": "jupanbot-v2",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2m1_3\"]"
     },
     {
       "id": "p2_sc_c2m1_4",
       "role": "scene",
-      "path": null,
+      "path": "part2/img/c2m1_4.webp",
       "size": [
         1024,
         1024
@@ -469,14 +469,14 @@
       "robot": "none",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2m1_4\"]"
     },
     {
       "id": "p2_sc_c2m2_1",
       "role": "scene",
-      "path": null,
+      "path": "part2/img/c2m2_1.webp",
       "size": [
         1024,
         1024
@@ -487,14 +487,14 @@
       "robot": "jupanbot-v2",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2m2_1\"]"
     },
     {
       "id": "p2_sc_c2m2_2",
       "role": "scene",
-      "path": null,
+      "path": "part2/img/c2m2_2.webp",
       "size": [
         1024,
         1024
@@ -505,14 +505,14 @@
       "robot": "jupanbot-v2",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2m2_2\"]"
     },
     {
       "id": "p2_sc_c2m2_3",
       "role": "scene",
-      "path": null,
+      "path": "part2/img/c2m2_3.webp",
       "size": [
         1024,
         1024
@@ -524,14 +524,14 @@
       "robot": "jupanbot-v2",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2m2_3\"]"
     },
     {
       "id": "p2_sc_c2m2_4",
       "role": "scene",
-      "path": null,
+      "path": "part2/img/c2m2_4.webp",
       "size": [
         1024,
         1024
@@ -542,14 +542,14 @@
       "robot": "none",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2m2_4\"]"
     },
     {
       "id": "p2_sc_c2mo_1",
       "role": "outro",
-      "path": null,
+      "path": "part2/img/c2mo_1.webp",
       "size": [
         1024,
         1024
@@ -560,14 +560,14 @@
       "robot": "none",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2mo_1\"]"
     },
     {
       "id": "p2_sc_c2mo_2",
       "role": "outro",
-      "path": null,
+      "path": "part2/img/c2mo_2.webp",
       "size": [
         1024,
         1024
@@ -578,14 +578,14 @@
       "robot": "none",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2mo_2\"]"
     },
     {
       "id": "p2_sc_c2mo_3",
       "role": "outro",
-      "path": null,
+      "path": "part2/img/c2mo_3.webp",
       "size": [
         1024,
         1024
@@ -596,14 +596,14 @@
       "robot": "jupanbot-v2",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2mo_3\"]"
     },
     {
       "id": "p2_sc_c2mo_4",
       "role": "outro",
-      "path": null,
+      "path": "part2/img/c2mo_4.webp",
       "size": [
         1024,
         1024
@@ -618,7 +618,7 @@
       "robot": "none",
       "prompt_en": "detailed 16-bit RPG pixel art drawn natively at high resolution, bright daytime laboratory, no text, no letters, no logos — comic panel, see docs/part2/GENSPARK_요청서_RSI2.md",
       "source_of": null,
-      "status": "todo",
+      "status": "ok",
       "embedded_in": "part2/index.html",
       "key": ".frame[data-img=\"c2mo_4\"]"
     }

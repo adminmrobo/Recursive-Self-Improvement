@@ -1,0 +1,318 @@
+[
+ {
+  "id": "zhang2026guard",
+  "type": "report",
+  "title": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+  "author": [
+   {
+    "family": "Zhang",
+    "given": "Minghe"
+   },
+   {
+    "family": "Kang",
+    "given": "Xuetao"
+   },
+   {
+    "family": "Ming",
+    "given": "Yifei"
+   },
+   {
+    "family": "Chen",
+    "given": "Yanfei"
+   },
+   {
+    "family": "Yu",
+    "given": "Han"
+   },
+   {
+    "family": "Zhuang",
+    "given": "Yufan"
+   },
+   {
+    "family": "Lee",
+    "given": "Chen-Yu"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "arXiv:2611.23476",
+  "lab": {
+   "work": "lab:work/zhang2026guard",
+   "role": "primary",
+   "supports": [
+    "lab:claim/guard-harness-only",
+    "lab:claim/guard-overgeneralization",
+    "lab:claim/guard-guarantee-self-review"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "PDF 원문(801·GUARD·Conitzer) 또는 arXiv 초록 페이지와 대조 (2026-11-20)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "sii2026second",
+  "type": "report",
+  "title": "No Second Run: Does RSI Stop at Frontier Pre-training?",
+  "author": [
+   {
+    "literal": "SII & Xinxu AI"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "arXiv:2611.10719",
+  "lab": {
+   "work": "lab:work/sii2026second",
+   "role": "primary",
+   "supports": [
+    "lab:claim/801-human-approval-p2"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "PDF 원문(801·GUARD·Conitzer) 또는 arXiv 초록 페이지와 대조 (2026-11-20)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "shumailov2024ai",
+  "type": "article-journal",
+  "title": "AI models collapse when trained on recursively generated data",
+  "author": [
+   {
+    "family": "Shumailov",
+    "given": "Ilia"
+   },
+   {
+    "family": "Shumaylov",
+    "given": "Zakhar"
+   },
+   {
+    "family": "Zhao",
+    "given": "Yiren"
+   },
+   {
+    "family": "Papernot",
+    "given": "Nicolas"
+   },
+   {
+    "family": "Anderson",
+    "given": "Ross"
+   },
+   {
+    "family": "Gal",
+    "given": "Yarin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/s41586-024-07566-y",
+  "lab": {
+   "work": "lab:work/shumailov2024ai",
+   "role": "primary",
+   "supports": [
+    "lab:claim/collapse-outside-signal"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": true
+   },
+   "checkedBy": "PDF 원문(801·GUARD·Conitzer) 또는 arXiv 초록 페이지와 대조 (2026-11-20)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "chen2026recursive",
+  "type": "report",
+  "title": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops",
+  "author": [
+   {
+    "family": "Chen",
+    "given": "Mingguang"
+   },
+   {
+    "family": "Wang",
+    "given": "Licheng"
+   },
+   {
+    "family": "Qu",
+    "given": "Bo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "arXiv:2607.07663",
+  "lab": {
+   "work": "lab:work/chen2026recursive",
+   "role": "primary",
+   "supports": [
+    "lab:claim/chen-hierarchy-p2"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "PDF 원문(801·GUARD·Conitzer) 또는 arXiv 초록 페이지와 대조 (2026-11-20)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "conitzer2026recursive",
+  "type": "report",
+  "title": "Is Recursive Self-Improvement Safe?",
+  "author": [
+   {
+    "family": "Conitzer",
+    "given": "Vincent"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "arXiv:2611.10261",
+  "lab": {
+   "work": "lab:work/conitzer2026recursive",
+   "role": "primary",
+   "supports": [
+    "lab:claim/conitzer-unknown-p2"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "PDF 원문(801·GUARD·Conitzer) 또는 arXiv 초록 페이지와 대조 (2026-11-20)",
+   "checkedSource": "external"
+  }
+ },
+ {
+  "id": "gohel2026selfimproving",
+  "type": "post",
+  "title": "How to Build Self-Improving Agents (infographic)",
+  "author": [
+   {
+    "family": "Gohel",
+    "given": "Rakesh"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "rakeshgohel.substack.com / @rakeshgohel01",
+  "URL": "https://rakeshgohel.substack.com",
+  "lab": {
+   "work": "lab:work/gohel2026selfimproving",
+   "role": "background",
+   "supports": [
+    "lab:claim/gohel-five-steps"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "사용자가 첨부한 인포그래픽 이미지와 대조 (2026-11-27). SNS 실무 가이드 — 구조의 출처로만 쓰고 효과의 근거로 쓰지 않음",
+   "checkedSource": "user"
+  }
+ },
+ {
+  "id": "ahn2026labskill",
+  "type": "software",
+  "title": "ahnboat_lab_explainer — 연구실 해설 스킬 개정 기록 (CHANGELOG)",
+  "author": [
+   {
+    "family": "안",
+    "given": "상선"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11
+    ]
+   ]
+  },
+  "container-title": "GitHub adminmrobo/ahnboat_lab_explainer",
+  "URL": "https://github.com/adminmrobo/ahnboat_lab_explainer/blob/main/CHANGELOG.md",
+  "lab": {
+   "work": "lab:work/ahn2026labskill",
+   "role": "case",
+   "supports": [
+    "lab:claim/lab-skill-revisions"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "저장소 커밋 fb8479a·9b5fd38·186a026·20eeae4·b548971·ac1f527과 대조 (2026-11-27)",
+   "checkedSource": "external"
+  }
+ }
+]

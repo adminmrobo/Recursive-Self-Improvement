@@ -1,0 +1,1539 @@
+{
+ "version": "1.0",
+ "page": "rsi_part2",
+ "nodes": [
+  {
+   "id": "lab:concept/agent-improvement-loop",
+   "type": "Concept",
+   "label": {
+    "ko": "에이전트 개선 순환",
+    "en": "Agent self-improvement loop"
+   },
+   "page": "rsi_part2",
+   "anchor": "#map",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "모델은 그대로 두고 규칙 파일을 피드백 → 작은 수정 → 사람 승인 → 정답 예시 확인 순서로 고쳐 다음 실행을 낫게 만드는 다섯 단계 순환"
+   }
+  },
+  {
+   "id": "lab:concept/skill-file",
+   "type": "Concept",
+   "label": {
+    "ko": "규칙 파일 (skill.md)",
+    "en": "Skill file"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s1",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "에이전트가 일할 때마다 먼저 읽는 짧은 지시문. 원칙과 이유를 적고 긴 자료는 가리키기만 한다"
+   }
+  },
+  {
+   "id": "lab:concept/rule-conflict-pairs",
+   "type": "Concept",
+   "label": {
+    "ko": "규칙끼리 부딪힐 수 있는 짝 n(n−1)/2",
+    "en": "Pairwise rule conflicts"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "규칙 n개에서 두 개를 고르는 조합의 수. 규칙 수의 제곱에 가깝게 늘어난다"
+   }
+  },
+  {
+   "id": "lab:method/principle-with-reason",
+   "type": "Method",
+   "label": {
+    "ko": "원칙 + 이유로 규칙 쓰기",
+    "en": "Principle-with-reason rules"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "규칙마다 그 이유를 적어 충돌 해소와 새 상황 적용을 돕는 작성법"
+   }
+  },
+  {
+   "id": "lab:concept/feedback-path",
+   "type": "Concept",
+   "label": {
+    "ko": "피드백 경로",
+    "en": "Feedback path"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s2",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "사람들이 이미 일하는 자리에서 지적이 저절로 모이게 하는 경로. 확인법은 클릭 수 세기"
+   }
+  },
+  {
+   "id": "lab:concept/feedback-funnel",
+   "type": "Concept",
+   "label": {
+    "ko": "피드백 깔때기 p^k",
+    "en": "Feedback funnel"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "단계마다 남는 비율 p를 클릭 수 k번 곱한 만큼만 피드백이 남는다"
+   }
+  },
+  {
+   "id": "lab:concept/improver-agent",
+   "type": "Concept",
+   "label": {
+    "ko": "개선 담당 에이전트",
+    "en": "Improver agent"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s3",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "정해진 때마다 제안한 것과 실제 응답을 견주어 규칙 파일의 작고 초점 있는 수정 하나를 초안으로 내는 두 번째 에이전트"
+   }
+  },
+  {
+   "id": "lab:method/one-small-edit",
+   "type": "Method",
+   "label": {
+    "ko": "한 번에 수정 하나",
+    "en": "One small focused edit"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "여러 규칙을 함께 바꾸지 않고 한 번에 하나만 바꿔 원인 추적과 되돌리기를 쉽게 하는 방법"
+   }
+  },
+  {
+   "id": "lab:method/bisect-revert",
+   "type": "Method",
+   "label": {
+    "ko": "반씩 나눠 되돌리기",
+    "en": "Bisection revert"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "여러 수정 중 원인을 찾을 때 절반씩 되돌려 보는 방법. 최악 log₂(수정 수)번 확인"
+   }
+  },
+  {
+   "id": "lab:concept/human-approval",
+   "type": "Concept",
+   "label": {
+    "ko": "사람 승인 (합치기 요청)",
+    "en": "Human approval via pull request"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s4",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "모든 수정은 합치기 요청으로 올라가 사람이 합쳐야 반영된다. 거절과 되돌리기, 추적 기록을 포함"
+   }
+  },
+  {
+   "id": "lab:concept/golden-outputs",
+   "type": "Concept",
+   "label": {
+    "ko": "정답 예시 묶음 (골든 아웃풋)",
+    "en": "Golden outputs"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s5",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "\"이렇게 나오면 맞다\"를 수정보다 먼저 정해 둔 예시 모음. 수정 전후 통과율을 재는 자"
+   }
+  },
+  {
+   "id": "lab:concept/pass-rate-noise",
+   "type": "Concept",
+   "label": {
+    "ko": "통과율의 흔들림 √(p(1−p)/n)",
+    "en": "Pass-rate standard error"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "definition": {
+    "ko": "실력이 그대로여도 예시 수가 적으면 통과율이 운에 따라 흔들리는 폭"
+   }
+  },
+  {
+   "id": "lab:limitation/rule-omission",
+   "type": "Limitation",
+   "label": {
+    "ko": "규칙을 줄이면 빠지는 경우가 생긴다",
+    "en": "Short rule files miss cases"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:limitation/wrong-feedback",
+   "type": "Limitation",
+   "label": {
+    "ko": "피드백에는 틀린 것이 섞인다",
+    "en": "Feedback can be wrong"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:limitation/small-edit-can-be-wrong",
+   "type": "Limitation",
+   "label": {
+    "ko": "작은 수정도 틀릴 수 있다",
+    "en": "Small edits can still be wrong"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:limitation/approval-not-measurement",
+   "type": "Limitation",
+   "label": {
+    "ko": "승인은 \"나아졌다\"는 측정이 아니다",
+    "en": "Approval is not measurement"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:limitation/golden-staleness",
+   "type": "Limitation",
+   "label": {
+    "ko": "정답 예시도 낡고 진짜 목표를 놓칠 수 있다",
+    "en": "Golden sets go stale"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:limitation/untraceable-auto-edit",
+   "type": "Limitation",
+   "label": {
+    "ko": "추적할 수 없는 자동 적용 수정",
+    "en": "Untraceable auto-applied edits"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:question/agent-takeover-myth",
+   "type": "Question",
+   "label": {
+    "ko": "개선 순환을 붙인 AI가 혼자 끝없이 똑똑해질까",
+    "en": "Does a self-improvement loop let an agent improve without limit on its own?"
+   },
+   "page": "rsi_part2",
+   "anchor": "#ambition",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:claim/guard-harness-only",
+   "type": "Claim",
+   "label": {
+    "ko": "GUARD는 모델 가중치를 고정하고 프롬프트·스킬·도구 규칙·메모리만 고친다",
+    "en": "GUARD edits only the harness, keeping weights frozen"
+   },
+   "page": "rsi_part2",
+   "anchor": "#ambition",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "zhang2026guard",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/guard-overgeneralization",
+   "type": "Claim",
+   "label": {
+    "ko": "채점자 없는 자기 수정은 과잉 적용과 망각을 낳고, GUARD는 \"이럴 때만\" 조건으로 수정 범위를 좁힌다",
+    "en": "Grader-free self-editing overgeneralizes; GUARD scopes edits"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "zhang2026guard",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/guard-guarantee-self-review",
+   "type": "Claim",
+   "label": {
+    "ko": "GUARD의 성능 유지 보장은 자기 점검 목록 기준이다",
+    "en": "GUARD non-regression holds on its self-review objective"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "zhang2026guard",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/801-human-approval-p2",
+   "type": "Claim",
+   "label": {
+    "ko": "사전학습 개선 사례(801)에서 조사 우선순위와 수정 승인은 사람이 맡았다",
+    "en": "In 801, humans own priorities and edit approval"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "sii2026second",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/collapse-outside-signal",
+   "type": "Claim",
+   "label": {
+    "ko": "바깥 신호 없이 자기 생성 데이터로만 돌면 분포의 꼬리가 사라진다",
+    "en": "Without outside data, recursive training loses distribution tails"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s2",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "shumailov2024ai",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/chen-hierarchy-p2",
+   "type": "Claim",
+   "label": {
+    "ko": "자기개선 성과는 주로 확인 신호가 강한 곳에서 나왔다 (정성적 관찰)",
+    "en": "Self-improvement gains track verification strength"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "chen2026recursive",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/conitzer-unknown-p2",
+   "type": "Claim",
+   "label": {
+    "ko": "RSI의 위험은 아직 이해되지 않았고, 멈추는 기준을 누가 정하는지가 열린 질문이다",
+    "en": "RSI risks are not yet understood"
+   },
+   "page": "rsi_part2",
+   "anchor": "#ambition",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "conitzer2026recursive",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/gohel-five-steps",
+   "type": "Claim",
+   "label": {
+    "ko": "자기개선 에이전트를 만드는 실무 다섯 단계: 규칙 파일, 피드백 경로, 개선 담당 에이전트, 사람 승인, 검증 장치",
+    "en": "Five practical steps for self-improving agents (practitioner guide)"
+   },
+   "page": "rsi_part2",
+   "anchor": "#map",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "gohel2026selfimproving",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/lab-skill-revisions",
+   "type": "Claim",
+   "label": {
+    "ko": "연구실 스킬은 저자 피드백 → 규칙 하나 수정 → 승인 → 전체 검색·다음 결과물로 확인하는 순환으로 고쳐졌다 (2026-11-14·20·22·26)",
+    "en": "Lab skill revised through feedback-edit-approve-verify cycles"
+   },
+   "page": "rsi_part2",
+   "anchor": "#practice",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "ahn2026labskill",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:simulation/rules",
+   "type": "Simulation",
+   "label": {
+    "ko": "대시보드 ① 규칙 파일 실험대",
+    "en": "Rule-file bench"
+   },
+   "page": "rsi_part2",
+   "anchor": "#p1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:simulation/funnel",
+   "type": "Simulation",
+   "label": {
+    "ko": "대시보드 ② 피드백 깔때기",
+    "en": "Feedback funnel"
+   },
+   "page": "rsi_part2",
+   "anchor": "#p2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:simulation/editsize",
+   "type": "Simulation",
+   "label": {
+    "ko": "대시보드 ③ 수정 크기 비교",
+    "en": "Edit-size comparison"
+   },
+   "page": "rsi_part2",
+   "anchor": "#p3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:simulation/approval",
+   "type": "Simulation",
+   "label": {
+    "ko": "대시보드 ④ 승인 창구",
+    "en": "Approval desk"
+   },
+   "page": "rsi_part2",
+   "anchor": "#p4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:simulation/golden",
+   "type": "Simulation",
+   "label": {
+    "ko": "대시보드 ⑤ 정답 예시 묶음 크기",
+    "en": "Golden-set size"
+   },
+   "page": "rsi_part2",
+   "anchor": "#p5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:simulation/duel-p2",
+   "type": "Simulation",
+   "label": {
+    "ko": "대결: 자동 적용 vs 사람 승인 (4주)",
+    "en": "Duel: auto-apply vs human approval"
+   },
+   "page": "rsi_part2",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:simulation/triage-practice",
+   "type": "Simulation",
+   "label": {
+    "ko": "실전 연습장: 이슈 분류 에이전트",
+    "en": "Practice: issue-triage agent"
+   },
+   "page": "rsi_part2",
+   "anchor": "#practice",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:simulation/edit-review",
+   "type": "Simulation",
+   "label": {
+    "ko": "AI 판단 코너: 수정안 5건 승인·거절",
+    "en": "AI check: approve or reject five edits"
+   },
+   "page": "rsi_part2",
+   "anchor": "#aicheck",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s1-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s1 확인 퀴즈 1",
+    "en": "Quiz s1-1"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s1-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s1 확인 퀴즈 2",
+    "en": "Quiz s1-2"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s2-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s2 확인 퀴즈 1",
+    "en": "Quiz s2-1"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s2-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s2 확인 퀴즈 2",
+    "en": "Quiz s2-2"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s3-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s3 확인 퀴즈 1",
+    "en": "Quiz s3-1"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s3-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s3 확인 퀴즈 2",
+    "en": "Quiz s3-2"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s4-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s4 확인 퀴즈 1",
+    "en": "Quiz s4-1"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s4-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s4 확인 퀴즈 2",
+    "en": "Quiz s4-2"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s5-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s5 확인 퀴즈 1",
+    "en": "Quiz s5-1"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:quiz/p2-s5-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "s5 확인 퀴즈 2",
+    "en": "Quiz s5-2"
+   },
+   "page": "rsi_part2",
+   "anchor": "#s5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:work/zhang2026guard",
+   "type": "Work",
+   "label": {
+    "ko": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+    "en": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance"
+   },
+   "page": "rsi_part2",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:work/sii2026second",
+   "type": "Work",
+   "label": {
+    "ko": "No Second Run: Does RSI Stop at Frontier Pre-training?",
+    "en": "No Second Run: Does RSI Stop at Frontier Pre-training?"
+   },
+   "page": "rsi_part2",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:work/shumailov2024ai",
+   "type": "Work",
+   "label": {
+    "ko": "AI models collapse when trained on recursively generated data",
+    "en": "AI models collapse when trained on recursively generated data"
+   },
+   "page": "rsi_part2",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:work/chen2026recursive",
+   "type": "Work",
+   "label": {
+    "ko": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops",
+    "en": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops"
+   },
+   "page": "rsi_part2",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:work/conitzer2026recursive",
+   "type": "Work",
+   "label": {
+    "ko": "Is Recursive Self-Improvement Safe?",
+    "en": "Is Recursive Self-Improvement Safe?"
+   },
+   "page": "rsi_part2",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:work/gohel2026selfimproving",
+   "type": "Work",
+   "label": {
+    "ko": "How to Build Self-Improving Agents (infographic)",
+    "en": "How to Build Self-Improving Agents (infographic)"
+   },
+   "page": "rsi_part2",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:work/ahn2026labskill",
+   "type": "Work",
+   "label": {
+    "ko": "ahnboat_lab_explainer — 연구실 해설 스킬 개정 기록 (CHANGELOG)",
+    "en": "ahnboat_lab_explainer — 연구실 해설 스킬 개정 기록 (CHANGELOG)"
+   },
+   "page": "rsi_part2",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "responsible",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:quiz/p2-s1-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/rule-conflict-pairs",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s1-2",
+   "p": "lab:assesses",
+   "o": "lab:method/principle-with-reason",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s2-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/feedback-funnel",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s2-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/feedback-path",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s3-1",
+   "p": "lab:assesses",
+   "o": "lab:method/bisect-revert",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s3-2",
+   "p": "lab:assesses",
+   "o": "lab:method/one-small-edit",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s4-1",
+   "p": "lab:assesses",
+   "o": "lab:limitation/untraceable-auto-edit",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s4-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/human-approval",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s5-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/golden-outputs",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-s5-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/pass-rate-noise",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/skill-file",
+   "p": "lab:partOf",
+   "o": "lab:concept/agent-improvement-loop",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/feedback-path",
+   "p": "lab:partOf",
+   "o": "lab:concept/agent-improvement-loop",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/improver-agent",
+   "p": "lab:partOf",
+   "o": "lab:concept/agent-improvement-loop",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/human-approval",
+   "p": "lab:partOf",
+   "o": "lab:concept/agent-improvement-loop",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/golden-outputs",
+   "p": "lab:partOf",
+   "o": "lab:concept/agent-improvement-loop",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/rule-conflict-pairs",
+   "p": "lab:partOf",
+   "o": "lab:concept/skill-file",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/principle-with-reason",
+   "p": "lab:partOf",
+   "o": "lab:concept/skill-file",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/feedback-funnel",
+   "p": "lab:partOf",
+   "o": "lab:concept/feedback-path",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/one-small-edit",
+   "p": "lab:partOf",
+   "o": "lab:concept/improver-agent",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/bisect-revert",
+   "p": "lab:relatedTo",
+   "o": "lab:method/one-small-edit",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/pass-rate-noise",
+   "p": "lab:partOf",
+   "o": "lab:concept/golden-outputs",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/skill-file",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/feedback-path",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/feedback-path",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/improver-agent",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/improver-agent",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/human-approval",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/human-approval",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/golden-outputs",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/skill-file",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/rule-omission",
+   "anchor": "#s1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/rule-omission",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/feedback-path",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/feedback-path",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/wrong-feedback",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/wrong-feedback",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/human-approval",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/improver-agent",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/small-edit-can-be-wrong",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/small-edit-can-be-wrong",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/human-approval",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/human-approval",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/approval-not-measurement",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/approval-not-measurement",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/golden-outputs",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/golden-outputs",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/golden-staleness",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/untraceable-auto-edit",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/human-approval",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/agent-improvement-loop",
+   "p": "lab:raises",
+   "o": "lab:question/agent-takeover-myth",
+   "anchor": "#ambition",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/skill-file",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/rules",
+   "anchor": "#p1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/feedback-path",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/funnel",
+   "anchor": "#p2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/one-small-edit",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/editsize",
+   "anchor": "#p3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/human-approval",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/approval",
+   "anchor": "#p4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/golden-outputs",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/golden",
+   "anchor": "#p5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/human-approval",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/duel-p2",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/agent-improvement-loop",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/triage-practice",
+   "anchor": "#practice",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/human-approval",
+   "p": "lab:demonstratedBy",
+   "o": "lab:simulation/edit-review",
+   "anchor": "#aicheck",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/guard-harness-only",
+   "p": "lab:supports",
+   "o": "lab:concept/skill-file",
+   "anchor": "#ambition",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/guard-overgeneralization",
+   "p": "lab:supports",
+   "o": "lab:method/one-small-edit",
+   "anchor": "#s3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/guard-guarantee-self-review",
+   "p": "lab:supports",
+   "o": "lab:limitation/golden-staleness",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/801-human-approval-p2",
+   "p": "lab:supports",
+   "o": "lab:concept/human-approval",
+   "anchor": "#s4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/collapse-outside-signal",
+   "p": "lab:supports",
+   "o": "lab:concept/feedback-path",
+   "anchor": "#s2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/chen-hierarchy-p2",
+   "p": "lab:supports",
+   "o": "lab:concept/golden-outputs",
+   "anchor": "#s5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/conitzer-unknown-p2",
+   "p": "lab:supports",
+   "o": "lab:question/agent-takeover-myth",
+   "anchor": "#ambition",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/gohel-five-steps",
+   "p": "lab:supports",
+   "o": "lab:concept/agent-improvement-loop",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/lab-skill-revisions",
+   "p": "lab:supports",
+   "o": "lab:concept/agent-improvement-loop",
+   "anchor": "#practice",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/guard-harness-only",
+   "p": "lab:assertedIn",
+   "o": "lab:work/zhang2026guard",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/guard-overgeneralization",
+   "p": "lab:assertedIn",
+   "o": "lab:work/zhang2026guard",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/guard-guarantee-self-review",
+   "p": "lab:assertedIn",
+   "o": "lab:work/zhang2026guard",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/801-human-approval-p2",
+   "p": "lab:assertedIn",
+   "o": "lab:work/sii2026second",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/collapse-outside-signal",
+   "p": "lab:assertedIn",
+   "o": "lab:work/shumailov2024ai",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/chen-hierarchy-p2",
+   "p": "lab:assertedIn",
+   "o": "lab:work/chen2026recursive",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/conitzer-unknown-p2",
+   "p": "lab:assertedIn",
+   "o": "lab:work/conitzer2026recursive",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/gohel-five-steps",
+   "p": "lab:assertedIn",
+   "o": "lab:work/gohel2026selfimproving",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/lab-skill-revisions",
+   "p": "lab:assertedIn",
+   "o": "lab:work/ahn2026labskill",
+   "anchor": "#export",
+   "confidence": "high"
+  }
+ ]
+}

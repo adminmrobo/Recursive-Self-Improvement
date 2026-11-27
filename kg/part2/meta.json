@@ -1,0 +1,46 @@
+{
+ "title": "주판봇의 야망과 도장 하나 — 어제의 지적을 오늘 기억하는 AI (재귀적 자기개선 2편)",
+ "number": "RSI-2",
+ "series": "연구실 해설",
+ "about": [
+  "lab:concept/agent-improvement-loop",
+  "lab:concept/skill-file",
+  "lab:concept/feedback-path",
+  "lab:concept/improver-agent",
+  "lab:concept/human-approval",
+  "lab:concept/golden-outputs"
+ ],
+ "basedOn": [
+  "zhang2026guard",
+  "sii2026second",
+  "shumailov2024ai",
+  "chen2026recursive",
+  "conitzer2026recursive",
+  "gohel2026selfimproving",
+  "ahn2026labskill"
+ ],
+ "educationalLevel": "입문",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-11-27",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "license": "",
+ "url": "https://adminmrobo.github.io/Recursive-Self-Improvement/part2/",
+ "registry": "KG_00_registry 0.2",
+ "learningResourceType": "interactive explainer",
+ "seeAlso": "https://adminmrobo.github.io/Recursive-Self-Improvement/",
+ "suggestedCitation": "안상선 (2026). 주판봇의 야망과 도장 하나 — 어제의 지적을 오늘 기억하는 AI (재귀적 자기개선 2편). 연구실 해설, v1.0."
+}
